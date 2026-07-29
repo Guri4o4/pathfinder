@@ -1,0 +1,92 @@
+[
+  {
+    "title": "UFV Campus Navigator & Room Finder",
+    "match_keywords": ["mapping", "routing", "dijkstra", "graph", "typescript", "frontend", "backend", "full-stack"],
+    "description": "A full-stack indoor mapping and routing application for the Abbotsford campus that computes the shortest path between classrooms using Dijkstra's algorithm and interactive floor plans.",
+    "languages": [
+      "TypeScript",
+      "Python",
+      "HTML/CSS"
+    ],
+    "level": "Intermediate",
+    "topics": [
+      "Web Development",
+      "Graph Algorithms",
+      "REST APIs"
+    ]
+  },
+  {
+    "title": "SecureShare",
+    "description": "A zero-knowledge file-sharing platform that utilizes end-to-end AES-256 encryption, secure cryptographic key exchanges, and digital signatures to protect files before they reach cloud storage.",
+    "match_keywords": ["encryption", "aes-256", "cryptography", "security", "go", "cloud", "zero-knowledge"],
+    "languages": [
+      "Go",
+      "JavaScript"
+    ],
+    "level": "Advanced",
+    "topics": [
+      "Cybersecurity",
+      "Cryptography",
+      "Cloud Storage"
+    ]
+  },
+  {
+    "title": "BC Transit Delay Predictor",
+    "description": "A data analytics pipeline that scrapes real-time transit data to identify patterns, clean missing datasets, and visualize seasonal public transit bottleneck trends in the Fraser Valley.",
+    "match_keywords": ["data science", "scraping", "analytics", "visualization", "python", "r", "transit", "pipeline"],
+    "languages": [
+      "Python",
+      "R"
+    ],
+    "level": "Intermediate",
+    "topics": [
+      "Data Science",
+      "Web Scraping",
+      "Data Visualization"
+    ]
+  },
+  {
+    "title": "EduBot Chatbot",
+    "description": "An intelligent academic advising assistant that leverages a localized large language model and Retrieval-Augmented Generation (RAG) to answer students' prerequisite and degree requirement questions.",
+    "match_keywords": ["ai", "llm", "rag", "nlp", "chatbot", "python", "vector database", "machine learning"],
+    "languages": [
+      "Python"
+    ],
+    "level": "Advanced",
+    "topics": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Vector Databases"
+    ]
+  },
+  {
+    "title": "ChoreOS Simulator",
+    "match_keywords": ["operating system", "kernel", "scheduling", "memory", "deadlock", "c++", "c", "systems"],
+    "description": "A lightweight operating system simulation tool built to demonstrate process scheduling policies, virtual memory management algorithms, and deadlock detection mechanisms in a controlled environment.",
+    "languages": [
+      "C++",
+      "C"
+    ],
+    "level": "Advanced",
+    "topics": [
+      "Systems Programming",
+      "Operating Systems",
+      "Memory Management"
+    ]
+  },
+  {
+    "title": "Fraser Valley AgriTech Sensor Hub",
+    "description": "An IoT data logging and monitoring system that aggregates soil moisture and temperature telemetry from hardware sensors via MQTT, storing data locally for real-time dashboard visualization.",
+    "match_keywords": ["iot", "mqtt", "telemetry", "hardware", "embedded", "c++", "dashboard", "sensors"],
+    "languages": [
+      "C++",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "topics": [
+      "Embedded Systems",
+      "IoT Architecture",
+      "Data Communication"
+    ]
+  }
+]
